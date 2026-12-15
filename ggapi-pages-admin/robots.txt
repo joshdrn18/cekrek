@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+Sitemap: https://cekrek-6xl.pages.dev/sitemap.xml
